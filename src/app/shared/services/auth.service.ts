@@ -132,7 +132,10 @@ export class AuthService {
         mensagem = 'Usuário não encontrado.';
         break;
       case 'auth/wrong-password':
-        mensagem = 'Senha incorreta.';
+        mensagem = 'Senha incorreta. Tente novamente.';
+        break;
+      case 'auth/invalid-credential':
+        mensagem = 'E-mail ou senha incorretos. Verifique seus dados.';
         break;
       case 'auth/too-many-requests':
         mensagem = 'Muitas tentativas. Tente novamente mais tarde.';
